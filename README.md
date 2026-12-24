@@ -2,7 +2,7 @@
 
 **Football Wins Above Replacement: a soccer value metric for player valuation, league strength and tactical analysis, with a public player-explorer prototype.**
 
-[Player explorer](https://futwar.vercel.app/) · [Project card on my portfolio](https://michael-shepherd.vercel.app/?project=futwar)
+[Player explorer](https://futwar.vercel.app/) · [Portfolio project card](https://michael-shepherd.vercel.app/?project=futwar)
 
 > **UNDER CONSTRUCTION — active research and development.**
 >
